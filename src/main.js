@@ -54,6 +54,8 @@ let $config = {
   gtag: {
     category: 'rf-voting',
   },
+  // pinboard sends this with its AIS address searches on the gateway
+  gatewayClientId: import.meta.env.VITE_DATABRIDGE_CLIENT_ID,
   anySearch: true,
   allowZipcodeSearch: false,
   printView: false,
