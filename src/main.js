@@ -67,6 +67,7 @@ let $config = {
       'address',
     ],
     searchDistance: 3,
+    addressSuggestions: true,
   },
   fieldsUsed: {
     section: 'site_type',
